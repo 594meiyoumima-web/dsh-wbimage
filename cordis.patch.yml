@@ -1,0 +1,7 @@
+# dsh-wbimage：WorkBuddy 积分出图（cordis 插件）
+# 不填 config 就用插件默认路径（~/.wbimage-tempkey / ~/wbimage-output）；
+# 需要自定就在 profile 的 cordis.patch.yml 里加一个同 id 的覆盖项（见 README）。
+- insert:
+    - id: wbimage
+      name: '@local/dsh-wbimage'
+      config: {}
