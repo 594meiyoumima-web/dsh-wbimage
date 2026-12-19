@@ -1,0 +1,17 @@
+{
+  "name": "@local/dsh-wbimage",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH 插件：WorkBuddy 积分出图（miora），支持可选 model，24h 凭证自动续签",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
