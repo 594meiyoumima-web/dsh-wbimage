@@ -1,4 +1,4 @@
-README.md# dsh-wbimage
+# dsh-wbimage
 
 DeepSeek Harness (DSH) 插件：用 **WorkBuddy 积分**出图（纯 HTTP，走 miora 网关）。
 从 `wbimage-bridge.cjs` MCP 桥接迁成的原生 cordis 插件（host-only，无独立 UI）。
